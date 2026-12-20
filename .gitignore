@@ -1,0 +1,9 @@
+# macOS
+.DS_Store
+
+# Dependencies and build output (journal-todo/.gitignore also covers these)
+node_modules/
+dist/
+
+# Logs
+*.log
