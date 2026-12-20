@@ -13,7 +13,8 @@ import ErrorBoundary from './components/ErrorBoundary.tsx'
 createRoot(document.getElementById('root')!).render(
   <StrictMode>
     <ErrorBoundary>
-      <BrowserRouter>
+      {/* Matches Vite's `base`, so routes work under /Journal/ on GitHub Pages. */}
+      <BrowserRouter basename={import.meta.env.BASE_URL.replace(/\/$/, '') || '/'}>
         <App />
       </BrowserRouter>
     </ErrorBoundary>
